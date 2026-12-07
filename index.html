@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coodflix Studio</title>
+<meta name="description" content="Coodflix designs, builds and launches fast, mobile-first websites for small businesses. Get a free website audit.">
+<meta property="og:title" content="Coodflix Studio: websites that work as hard as you do">
+<meta property="og:description" content="Design and development studio for small businesses. Fast, mobile-first websites that bring calls and leads.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://coodflix.com/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://coodflix.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE calm, premium, confident: a product launch page
+   IDEA the studio presents its websites the way a maker presents a new device: one object, lit, on white
+   PICTURE a laptop and phone showing a client site, growing as you scroll
+   COLOUR white and soft grey fields, near-black ink, one blue for actions, one black band
+   TYPE Inter Tight 600 tight-tracked for headings + Inter for text
+   LAYOUT centred hero over the device; tiles below; phone: headline, device, buttons */
+:root{color-scheme:light;--bg:#FFFFFF;--alt:#F5F5F7;--ink:#1D1D1F;--mute:#6E6E73;--line:#D2D2D7;--blue:#0068FF;--blueh:#0053CC}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Inter Tight',Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1.05;margin:0;text-wrap:balance}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.pill:hover{background:var(--blueh);text-decoration:none}
+.more::after{content:" ›";font-size:1.15em}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.gnav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.gnav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;flex-wrap:wrap}
+.logo{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.03em;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+.logo:hover{text-decoration:none}
+.logo svg{display:block}
+.gnav nav{display:flex;flex-wrap:wrap;gap:4px 28px;font-size:13px}
+.gnav nav a{color:#424245;padding:10px 0}
+.gnav nav a:hover{color:var(--ink);text-decoration:none}
+.gnav .pill{min-height:32px;padding:0 14px;font-size:13px}
+@media (max-width:640px){.gnav nav{display:none}}
+</style>
+<header class="gnav">
+<div class="wrap">
+<a class="logo" href="#top"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect width="22" height="22" rx="6" fill="#1D1D1F"/><path d="M9 7v8l6-4z" fill="#fff"/></svg>coodflix</a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#difference">Before &amp; after</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#process">Process</a></nav>
+<a class="pill" href="#audit">Free audit</a>
+</div>
+</header>
+
+<style>
+.hero{text-align:center;padding-top:clamp(56px,8vw,104px);overflow:hidden}
+.hero .name{font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(19px,2vw,24px);color:var(--mute);margin:0 0 12px;letter-spacing:-.02em}
+.hero h1{font-size:clamp(46px,7.6vw,96px);max-width:980px;margin:0 auto}
+.hero .sub{font-size:clamp(19px,2vw,24px);color:var(--mute);max-width:700px;margin:22px auto 0;letter-spacing:-.01em;line-height:1.4}
+.hero .acts{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:center;align-items:center;margin-top:34px;font-size:19px}
+.stage{position:relative;max-width:1000px;margin:clamp(48px,7vw,84px) auto 0;padding:0 16px}
+.lap{position:relative;width:86%;margin:0 auto;transform-origin:50% 100%}
+.lid{background:#1D1D1F;border-radius:18px 18px 4px 4px;padding:2.2%;box-shadow:0 40px 80px -40px rgba(0,0,0,.45)}
+.scr{aspect-ratio:16/10;background:#fff;border-radius:6px;overflow:hidden;text-align:left;display:flex;flex-direction:column}
+.base{height:16px;background:linear-gradient(#E3E3E8,#B9B9C0);border-radius:0 0 18px 18px;width:112%;margin-left:-6%;position:relative}
+.base::before{content:"";position:absolute;left:42%;right:42%;top:0;height:6px;background:#A1A1A8;border-radius:0 0 8px 8px}
+.ws-nav{display:flex;justify-content:space-between;align-items:center;padding:2.2% 4%;font-size:clamp(8px,1.1vw,13px);font-weight:600;border-bottom:1px solid #EEE}
+.ws-nav span:last-child{display:flex;gap:1.6em;color:var(--mute);font-weight:500}
+.ws-hero{flex:1;display:grid;grid-template-columns:1.1fr 1fr;gap:4%;padding:5% 4% 0;align-items:start}
+.ws-hero b{display:block;font-family:'Inter Tight',sans-serif;font-size:clamp(16px,3.3vw,40px);line-height:1;letter-spacing:-.04em}
+.ws-hero p{margin:5% 0 0;font-size:clamp(7px,1vw,12px);color:var(--mute);line-height:1.4}
+.ws-btns{display:flex;gap:6px;margin-top:6%}
+.ws-btns i{font-style:normal;font-size:clamp(7px,.9vw,11px);font-weight:600;padding:.6em 1.2em;border-radius:99px;background:var(--blue);color:#fff}
+.ws-btns i+i{background:#F5F5F7;color:var(--ink)}
+.ws-img{height:100%;border-radius:10px 10px 0 0;background:linear-gradient(160deg,#E8E8ED,#C7C7CC);position:relative;overflow:hidden}
+.ws-img::before{content:"";position:absolute;left:18%;right:18%;bottom:0;height:62%;background:#8E8E93;border-radius:50% 50% 0 0/36% 36% 0 0}
+.ws-img::after{content:"";position:absolute;left:36%;top:14%;width:28%;aspect-ratio:1;border-radius:50%;background:#AEAEB2}
+.phone{position:absolute;right:2%;bottom:0;width:20%;background:#1D1D1F;border-radius:22px;padding:1.2%;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.phone .ps{aspect-ratio:9/19;background:#fff;border-radius:16px;padding:12% 10%;display:flex;flex-direction:column;gap:7%;text-align:left}
+.phone b{font-family:'Inter Tight',sans-serif;font-size:clamp(9px,1.5vw,18px);line-height:1;letter-spacing:-.03em}
+.phone .pimg{flex:1;border-radius:8px;background:linear-gradient(160deg,#E8E8ED,#C7C7CC)}
+.phone i{font-style:normal;text-align:center;font-size:clamp(6px,.8vw,10px);font-weight:600;padding:.8em;border-radius:99px;background:var(--blue);color:#fff}
+.caption{font-size:13px;color:var(--mute);margin:18px 0 0}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<p class="name">Coodflix Studio</p>
+<h1 id="h1">Websites that work as hard as you do.</h1>
+<p class="sub">Designed, built and launched by one studio. Fast on every phone, simple to update, made to bring you calls and leads.</p>
+<div class="acts"><a class="pill" href="#audit">Get a free audit</a><a class="more" href="#work">See our work</a></div>
+</div>
+<div class="stage" aria-hidden="true">
+<div class="lap" id="lap">
+<div class="lid"><div class="scr">
+<div class="ws-nav"><span>Maple Movers</span><span><span>Services</span><span>Pricing</span><span>Contact</span></span></div>
+<div class="ws-hero"><div><b>Moving day, sorted.</b><p>Local and long-distance moves with careful crews and fixed prices.</p><div class="ws-btns"><i>Get a quote</i><i>Call now</i></div></div><div class="ws-img"></div></div>
+</div></div>
+<div class="base"></div>
+</div>
+<div class="phone" id="phone"><div class="ps"><b>Moving day, sorted.</b><div class="pimg"></div><i>Tap to call</i></div></div>
+</div>
+<div class="wrap"><p class="caption">Sample website design.</p></div>
+</section>
+
+<style>
+.band{padding-block:clamp(80px,10vw,140px)}
+.alt{background:var(--alt)}
+.dark{background:#000;color:#F5F5F7}
+.head{text-align:center;max-width:820px;margin:0 auto clamp(40px,5vw,64px)}
+.head h2{font-size:clamp(40px,5.6vw,72px)}
+.head p{margin:18px auto 0;font-size:clamp(18px,1.8vw,21px);color:var(--mute);max-width:620px;line-height:1.45}
+.dark .head p{color:#A1A1A6}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.tile{background:#fff;border-radius:28px;padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:12px;overflow:hidden;min-height:340px;position:relative}
+.tile h3{font-size:clamp(28px,2.8vw,40px)}
+.tile p{margin:0;color:var(--mute);max-width:420px}
+.tile .from{font-weight:600;color:var(--ink);font-size:15px}
+.t-big{grid-column:span 4}.t-sm{grid-column:span 2}.t-half{grid-column:span 3}
+.tile.ink{background:#1D1D1F;color:#F5F5F7}.tile.ink p{color:#A1A1A6}.tile.ink .from{color:#F5F5F7}
+.tile .art{margin-top:auto;display:flex;justify-content:center;align-items:flex-end;min-height:150px}
+@media (max-width:860px){.t-big,.t-sm,.t-half{grid-column:span 6}}
+</style>
+<section class="band alt" id="services" aria-labelledby="svh">
+<div class="wrap">
+<div class="head"><h2 id="svh">Everything your business needs online.</h2><p>Design and code from the same hands, so what you approve is exactly what goes live.</p></div>
+<div class="tiles">
+<article class="tile t-big"><span class="from">From $900</span><h3>Business websites</h3><p>Your services, photos, reviews, map and a quote form. Clear on every phone, easy for you to update.</p>
+<div class="art" aria-hidden="true"><svg width="100%" height="170" viewBox="0 0 560 170" preserveAspectRatio="xMidYMax meet"><rect x="70" y="10" width="420" height="160" rx="14" fill="#F5F5F7"/><rect x="70" y="10" width="420" height="26" rx="13" fill="#E8E8ED"/><rect x="96" y="60" width="170" height="20" rx="4" fill="#1D1D1F"/><rect x="96" y="88" width="120" height="20" rx="4" fill="#1D1D1F"/><rect x="96" y="122" width="80" height="26" rx="13" fill="#0068FF"/><rect x="300" y="56" width="166" height="114" rx="10" fill="#D2D2D7"/></svg></div></article>
+<article class="tile t-sm ink"><span class="from">From $400</span><h3>Landing pages</h3><p>One focused page that turns visitors into inquiries.</p>
+<div class="art" aria-hidden="true"><svg width="96" height="170" viewBox="0 0 96 170"><rect width="96" height="190" rx="18" fill="#3A3A3C"/><rect x="8" y="10" width="80" height="180" rx="12" fill="#F5F5F7"/><rect x="18" y="28" width="56" height="10" rx="3" fill="#1D1D1F"/><rect x="18" y="44" width="40" height="10" rx="3" fill="#1D1D1F"/><rect x="18" y="66" width="60" height="50" rx="6" fill="#D2D2D7"/><rect x="18" y="130" width="60" height="18" rx="9" fill="#0068FF"/></svg></div></article>
+<article class="tile t-half"><span class="from">Quote after audit</span><h3>Website remakes</h3><p>Old, slow and painful to update? We rebuild it modern, fast and simple to run.</p>
+<div class="art" aria-hidden="true"><svg width="260" height="150" viewBox="0 0 260 150"><rect x="0" y="20" width="120" height="130" rx="10" fill="#E8E8ED"/><rect x="14" y="40" width="80" height="6" rx="3" fill="#AEAEB2"/><rect x="14" y="52" width="90" height="6" rx="3" fill="#AEAEB2"/><rect x="14" y="64" width="70" height="6" rx="3" fill="#AEAEB2"/><path d="M128 85h18m-6-6 6 6-6 6" stroke="#1D1D1F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="152" y="0" width="108" height="150" rx="10" fill="#1D1D1F"/><rect x="166" y="22" width="70" height="14" rx="3" fill="#F5F5F7"/><rect x="166" y="42" width="50" height="14" rx="3" fill="#F5F5F7"/><rect x="166" y="116" width="56" height="18" rx="9" fill="#0068FF"/></svg></div></article>
+<article class="tile t-half"><span class="from">Per project</span><h3>Product UX/UI</h3><p>Dashboards and app screens for startups. Researched, designed and handed off clean.</p>
+<div class="art" aria-hidden="true"><svg width="300" height="150" viewBox="0 0 300 150"><rect width="300" height="150" rx="12" fill="#F5F5F7"/><rect width="64" height="150" rx="12" fill="#E8E8ED"/><rect x="80" y="16" width="60" height="34" rx="6" fill="#fff"/><rect x="148" y="16" width="60" height="34" rx="6" fill="#fff"/><rect x="216" y="16" width="68" height="34" rx="6" fill="#fff"/><g fill="#C7C7CC"><rect x="90" y="104" width="18" height="34" rx="3"/><rect x="118" y="86" width="18" height="52" rx="3"/><rect x="146" y="96" width="18" height="42" rx="3"/><rect x="174" y="72" width="18" height="66" rx="3"/><rect x="202" y="82" width="18" height="56" rx="3"/></g><rect x="230" y="58" width="18" height="80" rx="3" fill="#0068FF"/></svg></div></article>
+<article class="tile t-sm"><span class="from">$50 a month</span><h3>Care plan</h3><p>Updates, small changes and backups, every month.</p>
+<div class="art" aria-hidden="true"><svg width="150" height="140" viewBox="0 0 150 140"><rect x="5" y="10" width="140" height="130" rx="16" fill="#F5F5F7"/><rect x="5" y="10" width="140" height="32" rx="16" fill="#1D1D1F"/><g fill="#D2D2D7"><rect x="20" y="56" width="22" height="18" rx="4"/><rect x="50" y="56" width="22" height="18" rx="4"/><rect x="80" y="56" width="22" height="18" rx="4"/><rect x="110" y="56" width="22" height="18" rx="4"/><rect x="20" y="82" width="22" height="18" rx="4"/><rect x="80" y="82" width="22" height="18" rx="4"/><rect x="110" y="82" width="22" height="18" rx="4"/><rect x="20" y="108" width="22" height="18" rx="4"/><rect x="50" y="108" width="22" height="18" rx="4"/></g><rect x="50" y="82" width="22" height="18" rx="4" fill="#0068FF"/></svg></div></article>
+<article class="tile t-big ink"><span class="from">Included in every website</span><h3>Built to be found and to sell.</h3><p>Mobile-first layouts, one-tap call and quote buttons, fast loading, basic SEO and Google Business set-up.</p>
+<div class="art" aria-hidden="true" style="justify-content:flex-start;gap:12px;flex-wrap:wrap;align-items:center;min-height:auto">
+<span style="border:1px solid #424245;border-radius:99px;padding:10px 18px;font-size:15px">Mobile-first</span><span style="border:1px solid #424245;border-radius:99px;padding:10px 18px;font-size:15px">One-tap call</span><span style="border:1px solid #424245;border-radius:99px;padding:10px 18px;font-size:15px">Quote forms</span><span style="border:1px solid #424245;border-radius:99px;padding:10px 18px;font-size:15px">Fast loading</span><span style="border:1px solid #424245;border-radius:99px;padding:10px 18px;font-size:15px">Basic SEO</span></div></article>
+</div>
+</div>
+</section>
+
+<style>
+.cutwrap{max-width:1000px;margin:0 auto}
+.cutbox{position:relative;aspect-ratio:16/9;max-height:62vh;width:100%;border-radius:24px;overflow:hidden;--cut:12%;background:#111}
+.scene{position:absolute;inset:0;padding:clamp(18px,4vw,48px);display:flex;flex-direction:column;gap:clamp(8px,1.4vw,14px)}
+.old{background:#E9E4D8;color:#333;font-family:'Times New Roman',serif}
+.old .ot{color:#1D3D8F;text-decoration:underline;font-size:clamp(20px,3.2vw,38px)}
+.old p{max-width:560px;font-size:clamp(11px,1.3vw,15px);margin:0}
+.old .om{display:flex;gap:12px;color:#1D3D8F;text-decoration:underline;font-size:clamp(11px,1.2vw,14px);flex-wrap:wrap}
+.old .oi{flex:1;background:repeating-linear-gradient(45deg,#C9C2B2 0 10px,#D6D0C2 10px 20px)}
+.new{background:#fff;color:var(--ink);clip-path:inset(0 0 0 var(--cut));display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:center}
+.new b{font-family:'Inter Tight',sans-serif;font-size:clamp(26px,5.2vw,64px);line-height:1;letter-spacing:-.045em;display:block}
+.new p{margin:4% 0 0;color:var(--mute);font-size:clamp(11px,1.4vw,17px)}
+.new .nb{display:flex;gap:8px;margin-top:6%;flex-wrap:wrap}
+.new .nb i{font-style:normal;font-size:clamp(10px,1.2vw,15px);font-weight:600;padding:.7em 1.3em;border-radius:99px;background:var(--blue);color:#fff}
+.new .nb i+i{background:#F5F5F7;color:var(--ink)}
+.new .ni{align-self:stretch;border-radius:16px;background:linear-gradient(160deg,#E8E8ED,#C7C7CC)}
+.splice{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.splice::after{content:"‹ ›";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;color:#1D1D1F;display:grid;place-items:center;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.cutctl{display:flex;align-items:center;gap:16px;margin-top:24px;color:#A1A1A6;font-size:15px}
+.cutctl input{flex:1;accent-color:#F5F5F7;height:44px}
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 48px;margin-top:40px}
+.vs h3{font-size:22px;letter-spacing:-.02em;margin-bottom:10px}
+.vs ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:#A1A1A6}
+</style>
+<section class="band dark" id="difference" aria-labelledby="dh">
+<div class="wrap">
+<div class="head"><h2 id="dh">Same business.<br>A whole new first impression.</h2><p>Scroll or drag to watch a dated website become one that sells.</p></div>
+<div class="cutwrap" id="cutwrap">
+<div class="cutbox" id="cutbox">
+<div class="scene old" aria-hidden="true"><div class="ot">Welcome to Our Website!!!</div><p>We are a family owned company serving the area since many years. Please click the links below to learn more about our services, our history, our team and our contact information page...</p><div class="om"><span>Home</span><span>About Us</span><span>Gallery</span><span>Links</span><span>Guestbook</span></div><div class="oi"></div></div>
+<div class="scene new" aria-hidden="true"><div><b>Moving day, sorted.</b><p>Careful crews, fixed prices, booked in two minutes.</p><div class="nb"><i>Get a quote</i><i>Call now</i></div></div><div class="ni"></div></div>
+<div class="splice"></div>
+</div>
+<div class="cutctl"><label for="cutr">Before</label><input id="cutr" type="range" min="0" max="100" value="88" aria-label="Compare before and after"><span>After</span></div>
+</div>
+<div class="vs cutwrap">
+<div><h3>Before</h3><ul><li>Tiny text, hard to read on a phone</li><li>No clear way to call or get a quote</li><li>Slow, and painful to update</li></ul></div>
+<div><h3 style="color:#F5F5F7">After Coodflix</h3><ul><li>The offer is clear the moment it opens</li><li>One-tap call and quote buttons</li><li>Fast on any phone, easy to update</li></ul></div>
+</div>
+</div>
+</section>
+
+<style>
+.gal{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(4vw,16px) 8px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.card{flex:none;width:min(86vw,760px);scroll-snap-align:center;border-radius:28px;background:var(--alt);overflow:hidden;display:flex;flex-direction:column}
+.card .txt{padding:clamp(26px,3.4vw,44px) clamp(26px,3.4vw,44px) 0}
+.card .kind{font-size:15px;font-weight:600;color:var(--mute)}
+.card h3{font-size:clamp(34px,4vw,52px);margin-top:6px}
+.card p{margin:12px 0 0;color:var(--mute);max-width:520px}
+.card .soon{display:inline-block;margin-top:14px;font-size:15px;color:var(--ink);font-weight:600}
+.card .shot{margin-top:auto;padding:36px 36px 0;display:flex;justify-content:center;align-items:flex-end;height:clamp(240px,32vw,340px)}
+.galnav{display:flex;justify-content:flex-end;gap:12px;margin-top:24px}
+.galnav button{width:44px;height:44px;border-radius:50%;border:0;background:#E8E8ED;color:var(--ink);font-size:20px;cursor:pointer}
+.galnav button:hover{background:#D2D2D7}
+.dash{width:100%;max-width:560px;height:100%;background:#fff;border-radius:14px 14px 0 0;display:flex;overflow:hidden;box-shadow:0 -1px 0 #E8E8ED}
+.dash .side{width:22%;background:#FBFBFD;border-right:1px solid #EEE;padding:16px 12px;display:grid;gap:10px;align-content:start}
+.dash i{display:block;border-radius:4px;background:#E8E8ED;height:8px}
+.dash .main{flex:1;padding:18px;display:flex;flex-direction:column;gap:14px}
+.dash .kpis{display:flex;gap:10px}.dash .kpis span{flex:1;height:54px;border-radius:10px;background:#F5F5F7}
+.dash .chart{flex:1;display:flex;align-items:flex-end;gap:8px;padding:12px;background:#FBFBFD;border-radius:10px}
+.dash .chart span{flex:1;border-radius:4px 4px 0 0;background:#D2D2D7}
+.evt{width:100%;max-width:560px;height:100%;background:#fff;border-radius:14px 14px 0 0;padding:22px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:12px}
+.evt b{grid-column:1/-1;font-family:'Inter Tight',sans-serif;font-size:clamp(22px,2.6vw,32px);letter-spacing:-.04em;line-height:1}
+.evt span{border-radius:10px;background:linear-gradient(160deg,#E8E8ED,#C7C7CC)}
+.ph{width:190px;height:100%;background:#1D1D1F;border-radius:30px 30px 0 0;padding:8px 8px 0}
+.ph .in{height:100%;background:#fff;border-radius:23px 23px 0 0;padding:24px 16px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.ph small{font-size:12px;color:var(--mute);font-weight:600}
+.ph .tok{font-family:'Inter Tight',sans-serif;font-weight:600;font-size:56px;letter-spacing:-.05em;line-height:1}
+.ph .pl{font-size:12px;font-weight:600;background:#EAF2FF;color:var(--blueh);padding:6px 12px;border-radius:99px}
+.ph i{display:block;height:7px;border-radius:4px;background:#E8E8ED;width:85%}
+</style>
+<section class="band" id="work" aria-labelledby="wh">
+<div class="wrap head"><h2 id="wh">Recent work.</h2><p>A fintech dashboard, an events website and a healthcare app concept.</p></div>
+<div class="gal" id="gal" tabindex="0" aria-label="Projects">
+<article class="card"><div class="txt"><span class="kind">Fintech · UX/UI design</span><h3>AllayPay</h3><p>A B2B payments dashboard and the B2C marketing website, designed with the client's product and development team.</p><span class="soon">Case study coming soon</span></div>
+<div class="shot" aria-hidden="true"><div class="dash"><div class="side"><i style="background:#1D1D1F;width:60%"></i><i></i><i></i><i></i><i></i></div><div class="main"><i style="width:36%;height:12px;background:#1D1D1F"></i><div class="kpis"><span></span><span></span><span></span></div><div class="chart"><span style="height:35%"></span><span style="height:55%"></span><span style="height:45%"></span><span style="height:70%"></span><span style="height:60%"></span><span style="height:88%;background:var(--blue)"></span><span style="height:72%"></span></div></div></div></div></article>
+<article class="card"><div class="txt"><span class="kind">Events · Front-end development</span><h3>Foodieland</h3><p>A food-stall events business moved from a hard-to-manage WordPress site to a fast Next.js website, where new events go up without redoing layouts.</p><span class="soon">Case study coming soon</span></div>
+<div class="shot" aria-hidden="true"><div class="evt"><b>Food stalls. Big weekends.</b><span></span><span></span></div></div></article>
+<article class="card"><div class="txt"><span class="kind">Healthcare · UX case study</span><h3>OPD Saathi</h3><p>An app concept that turns the long wait in government hospital OPD queues into a clear token, a live count and less crowding.</p><span class="soon">Case study coming soon</span></div>
+<div class="shot" aria-hidden="true"><div class="ph"><div class="in"><small>Your token</small><span class="tok">A-24</span><span class="pl">8 people ahead</span><i></i><i style="width:65%"></i><i style="width:75%"></i></div></div></div></article>
+</div>
+<div class="wrap galnav"><button type="button" id="gp" aria-label="Previous project">‹</button><button type="button" id="gn" aria-label="Next project">›</button></div>
+</section>
+
+<style>
+.say{padding-block:clamp(60px,9vw,130px)}
+.say p{font-family:'Inter Tight',sans-serif;font-weight:600;letter-spacing:-.035em;font-size:clamp(34px,4.8vw,64px);line-height:1.1;margin:0;max-width:1000px}
+.say .w{color:#D2D2D7;transition:color .2s}
+.say .w.on,.no-anim .say .w{color:var(--ink)}
+</style>
+<section class="wrap say" aria-label="How we work"><p id="say">One studio, from the first sketch to the day you launch. No hand-offs between designers and developers. No details lost. No waiting on three agencies to agree.</p></section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.plan{background:#fff;border-radius:28px;padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;gap:16px;text-align:center;align-items:center}
+.plan h3{font-size:30px}
+.plan .tagline{margin:0;color:var(--mute);min-height:3em}
+.plan .price{font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(48px,4.6vw,60px);letter-spacing:-.04em;line-height:1}
+.plan .unit{font-size:15px;color:var(--mute);margin-top:-8px}
+.plan ul{list-style:none;margin:8px 0 0;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:10px;width:100%;color:#424245;font-size:16px}
+.plan .badge{font-size:13px;font-weight:600;color:var(--blueh)}
+.plan .pill{margin-top:auto}
+.terms{text-align:center;color:var(--mute);margin:32px 0 0;font-size:15px}
+</style>
+<section class="band alt" id="pricing" aria-labelledby="prh">
+<div class="wrap">
+<div class="head"><h2 id="prh">Clear prices. No surprises.</h2><p>Choose a starting point, or get an exact quote after your free audit.</p></div>
+<div class="plans">
+<div class="plan"><span class="badge">&nbsp;</span><h3>Landing page</h3><p class="tagline">One page for an offer, service or campaign.</p><span class="price">$400</span><span class="unit">starting price</span><ul><li>Designed and built for you</li><li>Mobile-first and fast</li><li>Click-to-call and inquiry form</li><li>Live in about 7 days</li></ul><a class="pill" href="#audit">Start a project</a></div>
+<div class="plan"><span class="badge">Best for most businesses</span><h3>Business website</h3><p class="tagline">Your whole business, clearly online.</p><span class="price">$900</span><span class="unit">starting price</span><ul><li>4 to 5 pages</li><li>Quote form, map and reviews</li><li>Basic SEO and speed set-up</li><li>Live in 10 to 14 days</li></ul><a class="pill" href="#audit">Start a project</a></div>
+<div class="plan"><span class="badge">&nbsp;</span><h3>Care plan</h3><p class="tagline">Keep your site fresh, month after month.</p><span class="price">$50</span><span class="unit">per month</span><ul><li>Text, photo and price updates</li><li>Small design changes</li><li>Backups and checks</li><li>Cancel anytime</li></ul><a class="pill" href="#audit">Add care plan</a></div>
+</div>
+<p class="terms">50% to start, 50% at launch. Domain and hosting billed at cost.</p>
+</div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;position:relative;padding-top:34px}
+.steps::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.steps .fill{position:absolute;left:0;right:0;top:9px;height:2px;background:var(--ink);transform-origin:left;transform:scaleX(1)}
+.js .steps .fill{transform:scaleX(0)}
+.step{position:relative}
+.step::before{content:"";position:absolute;top:-31px;left:0;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--ink)}
+.step h3{font-size:24px;letter-spacing:-.025em}
+.step .when{font-size:14px;color:var(--mute);font-weight:600;display:block;margin:6px 0 8px}
+.step p{margin:0;color:#424245;font-size:16px}
+@media (max-width:860px){.steps{grid-template-columns:1fr;padding-top:0;padding-left:30px}.steps::before,.steps .fill{left:5px;right:auto;top:0;bottom:0;width:2px;height:auto}.steps .fill{transform-origin:top;transform:scaleY(1)}.js .steps .fill{transform:scaleY(0)}.step::before{top:6px;left:-30px}}
+</style>
+<section class="band" id="process" aria-labelledby="sh">
+<div class="wrap">
+<div class="head"><h2 id="sh">From hello to live in about two weeks.</h2></div>
+<div class="steps" id="steps"><span class="fill" id="sfill"></span>
+<div class="step"><h3>Audit</h3><span class="when">Free</span><p>We review your site and show what is costing you calls.</p></div>
+<div class="step"><h3>Design</h3><span class="when">Days 1 to 5</span><p>You see every page in Figma before any code is written.</p></div>
+<div class="step"><h3>Build</h3><span class="when">Days 5 to 12</span><p>Coded fast and mobile-first, with your real content.</p></div>
+<div class="step"><h3>Launch</h3><span class="when">Day 14</span><p>Live on your domain, tested on phones, set up on Google.</p></div>
+<div class="step"><h3>Care</h3><span class="when">Monthly</span><p>New prices, photos or pages whenever you need them.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.cta .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:center}
+.cta h2{font-size:clamp(44px,5.6vw,72px)}
+.cta .lead{font-size:clamp(18px,1.8vw,21px);color:var(--mute);max-width:460px;margin:20px 0 0;line-height:1.45}
+.cta .mail{margin:20px 0 0;color:#424245}
+form{background:#fff;border-radius:28px;padding:clamp(24px,3vw,36px);display:grid;gap:14px}
+form label{display:grid;gap:6px;font-weight:500;font-size:15px;color:#424245}
+form input,form textarea{font:400 17px Inter,system-ui,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:48px;width:100%}
+form input:focus,form textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 4px rgba(0,104,255,.15)}
+form textarea{resize:vertical;min-height:96px}
+form .pill{width:100%;min-height:50px}
+#fmsg{margin:0;font-size:15px;color:#424245;min-height:1.5em}
+</style>
+<section class="band alt cta" id="audit" aria-labelledby="ah">
+<div class="wrap in">
+<div><h2 id="ah">Is your website losing customers?</h2><p class="lead">Send us your link. We will reply with three clear fixes to get more calls and leads. Free, with no obligation.</p><p class="mail">Prefer email? devender@coodflix.com</p></div>
+<form id="af" novalidate>
+<label for="fn">Name<input id="fn" name="name" autocomplete="name" required></label>
+<label for="fe">Email<input id="fe" name="email" type="email" autocomplete="email" required></label>
+<label for="fw">Website<input id="fw" name="website" type="url" placeholder="https://"></label>
+<label for="fm">What do you need?<textarea id="fm" name="message"></textarea></label>
+<button class="pill" type="submit">Get my free audit</button>
+<p id="fmsg" role="status"></p>
+</form>
+</div>
+</section>
+
+<style>
+.foot{background:var(--alt);color:var(--mute);font-size:12px;line-height:1.5}
+.foot .wrap{padding-block:20px 22px}
+.fnote{margin:0;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.fcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.fcols h4{margin:0 0 10px;font-size:12px;font-weight:600;color:var(--ink)}
+.fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.fcols a{color:#424245}.fcols a:hover{color:var(--ink);text-decoration:underline}
+.fbar{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding-top:16px}
+.fbar .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:600}
+@media (max-width:700px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<footer class="foot">
+<div class="wrap">
+<p class="fnote">Prices are starting points in US dollars. Final quotes depend on pages, content and features, and are confirmed in writing before work begins. Payments by bank transfer or Wise in USD, CAD or GBP.</p>
+<div class="fcols">
+<div><h4>Services</h4><ul><li><a href="#services">Business websites</a></li><li><a href="#services">Landing pages</a></li><li><a href="#services">Website remakes</a></li><li><a href="#services">Product UX/UI</a></li><li><a href="#pricing">Care plan</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#difference">Before &amp; after</a></li></ul></div>
+<div><h4>Contact</h4><ul><li>devender@coodflix.com</li><li><a href="#audit">Free website audit</a></li><li>Working with clients in Canada, the UK, Australia and India</li></ul></div>
+<div><h4>Follow</h4><ul><li><a href="https://www.linkedin.com/in/devender-singh-ux">LinkedIn</a></li><li><a href="https://dribbble.com/devendersingh385">Dribbble</a></li><li><a href="https://www.instagram.com/uxbydevender">Instagram</a></li></ul></div>
+</div>
+<div class="fbar"><span class="brand"><svg width="16" height="16" viewBox="0 0 22 22" aria-hidden="true"><rect width="22" height="22" rx="6" fill="#1D1D1F"/><path d="M9 7v8l6-4z" fill="#fff"/></svg>Coodflix Studio</span><span>Copyright © 2026 Coodflix. All rights reserved.</span><span>Designed and built by Devender Singh</span></div>
+</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+{
+const box=document.getElementById('cutbox'),rng=document.getElementById('cutr');
+const setCut=v=>{box.style.setProperty('--cut',(100-v)+'%')};
+setCut(+rng.value);
+rng.addEventListener('input',()=>setCut(+rng.value));
+
+const gal=document.getElementById('gal');
+const step=d=>{const c=gal.querySelector('.card');gal.scrollBy({left:d*(c.offsetWidth+20),behavior:'smooth'})};
+document.getElementById('gp').addEventListener('click',()=>step(-1));
+document.getElementById('gn').addEventListener('click',()=>step(1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+const form=document.getElementById('af'),msg=document.getElementById('fmsg');
+form.addEventListener('submit',e=>{e.preventDefault();
+const n=document.getElementById('fn').value.trim(),m=document.getElementById('fe').value.trim();
+if(!n||!/^\S+@\S+\.\S+$/.test(m)){msg.textContent='Please add your name and a valid email.';return}
+const KEY='YOUR_WEB3FORMS_ACCESS_KEY';
+if(KEY.startsWith('YOUR_')){msg.textContent='Form not connected yet: add your Web3Forms access key.';return}
+const btn=form.querySelector('button');btn.disabled=true;msg.textContent='Sending...';
+const data=new FormData(form);data.append('access_key',KEY);data.append('subject','New audit request from coodflix.com');data.append('from_name','Coodflix website');
+fetch('https://api.web3forms.com/submit',{method:'POST',body:data}).then(r=>r.json()).then(j=>{if(j.success){form.reset();msg.textContent='Thanks! We will reply within one working day.'}else{msg.textContent='Something went wrong. Please email devender@coodflix.com.'}}).catch(()=>{msg.textContent='Could not send. Please email devender@coodflix.com.'}).finally(()=>{btn.disabled=false});});
+
+const say=document.getElementById('say');
+say.innerHTML=say.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const noAnim=()=>{document.documentElement.classList.add('no-anim');const f=document.getElementById('sfill');f.style.transform='none'};
+const start=()=>{
+const g=window.gsap,ST=window.ScrollTrigger;
+if(!g||!ST||reduce){noAnim();return}
+g.registerPlugin(ST);
+
+g.from('.hero .name, .hero h1, .hero .sub, .hero .acts',{y:30,opacity:0,duration:1.1,stagger:.12,ease:'power3.out'});
+g.from('.stage',{y:80,opacity:0,duration:1.4,delay:.35,ease:'power3.out'});
+g.fromTo('#lap',{scale:.86},{scale:1,ease:'none',scrollTrigger:{trigger:'.stage',start:'top 85%',end:'bottom 70%',scrub:true}});
+g.fromTo('#phone',{yPercent:30},{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.stage',start:'top 85%',end:'bottom 60%',scrub:true}});
+
+g.utils.toArray('.head').forEach(h=>g.from(h.children,{y:40,opacity:0,duration:1,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 85%'}}));
+g.utils.toArray('.tile').forEach(t=>g.from(t,{y:60,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:t,start:'top 90%'}}));
+g.from('.card',{x:80,opacity:0,duration:1.1,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'#gal',start:'top 85%'}});
+g.from('.plan',{y:60,opacity:0,duration:1,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'.plans',start:'top 85%'}});
+
+const o={v:0};
+const mm=g.matchMedia();
+mm.add('(min-width: 900px)',()=>{g.fromTo(o,{v:0},{v:100,ease:'none',onUpdate:()=>{rng.value=o.v;setCut(o.v)},scrollTrigger:{trigger:'#cutwrap',start:'center center',end:'+=900',pin:true,scrub:.6}});
+g.to('#sfill',{scaleX:1,ease:'none',scrollTrigger:{trigger:'#steps',start:'top 75%',end:'bottom 55%',scrub:true}});});
+mm.add('(max-width: 899px)',()=>{g.fromTo(o,{v:0},{v:100,ease:'none',onUpdate:()=>{rng.value=o.v;setCut(o.v)},scrollTrigger:{trigger:'#cutbox',start:'top 80%',end:'bottom 35%',scrub:.6}});
+g.to('#sfill',{scaleY:1,ease:'none',scrollTrigger:{trigger:'#steps',start:'top 75%',end:'bottom 60%',scrub:true}});});
+
+const ws=g.utils.toArray('#say .w');
+ST.create({trigger:'#say',start:'top 75%',end:'bottom 45%',scrub:true,onUpdate:s=>{const n=Math.round(s.progress*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n))}});
+addEventListener('load',()=>ST.refresh());
+};
+try{start()}catch(err){noAnim()}
+}
+</script>
+</body>
+</html>
