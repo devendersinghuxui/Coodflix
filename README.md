@@ -14,6 +14,6 @@ A single static page (HTML, CSS, GSAP from cdnjs). No build step.
 3. **Domain:** add `coodflix.com` in the Vercel project's Domains settings and update DNS at the registrar.
 
 ## To do
-- Replace CSS mockups with real project screenshots (AllayPay, Foodieland, OPD Saathi)
-- Link case studies when ready
+- ~~Replace CSS mockups with real project screenshots~~ (done)
+- ~~Link case studies when ready~~ (done)
 - Move to Next.js when the site is redesigned
