@@ -372,7 +372,7 @@ const form=document.getElementById('af'),msg=document.getElementById('fmsg');
 form.addEventListener('submit',e=>{e.preventDefault();
 const n=document.getElementById('fn').value.trim(),m=document.getElementById('fe').value.trim();
 if(!n||!/^\S+@\S+\.\S+$/.test(m)){msg.textContent='Please add your name and a valid email.';return}
-const KEY='YOUR_WEB3FORMS_ACCESS_KEY';
+const KEY='1fedcdb1-7779-4bc2-b50b-ff1627dae62d';
 if(KEY.startsWith('YOUR_')){msg.textContent='Form not connected yet: add your Web3Forms access key.';return}
 const btn=form.querySelector('button');btn.disabled=true;msg.textContent='Sending...';
 const data=new FormData(form);data.append('access_key',KEY);data.append('subject','New audit request from coodflix.com');data.append('from_name','Coodflix website');
