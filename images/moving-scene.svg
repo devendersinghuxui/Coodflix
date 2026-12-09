@@ -34,7 +34,7 @@
   <g>
     <rect x="236" y="318" width="214" height="150" rx="14" fill="#1F4BFF"/>
     <rect x="252" y="336" width="182" height="46" rx="8" fill="#3A63FF"/>
-    <text x="343" y="368" text-anchor="middle" font-family="Inter Tight, Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#fff" letter-spacing="-.5">MAPLE MOVERS</text>
+    <text x="343" y="368" text-anchor="middle" font-family="Inter Tight, Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#fff" letter-spacing="-.5">MOVERS</text>
     <path d="M450 368h56c10 0 18 5 23 13l26 40c3 5 5 11 5 17v24c0 4-3 6-6 6H450z" fill="#1D1D1F"/>
     <path d="M466 382h36c5 0 9 2 12 6l18 28h-66z" fill="#BFD0FF"/>
     <rect x="236" y="452" width="324" height="16" rx="8" fill="#14161D"/>

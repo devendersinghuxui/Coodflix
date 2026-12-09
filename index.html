@@ -82,20 +82,34 @@ a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 .scr{aspect-ratio:16/10;background:#fff;border-radius:6px;overflow:hidden;text-align:left;display:flex;flex-direction:column}
 .base{height:16px;background:linear-gradient(#E3E3E8,#B9B9C0);border-radius:0 0 18px 18px;width:112%;margin-left:-6%;position:relative}
 .base::before{content:"";position:absolute;left:42%;right:42%;top:0;height:6px;background:#A1A1A8;border-radius:0 0 8px 8px}
-.ws-nav{display:flex;justify-content:space-between;align-items:center;padding:2.2% 4%;font-size:clamp(8px,1.1vw,13px);font-weight:600;border-bottom:1px solid #EEE}
-.ws-nav span:last-child{display:flex;gap:1.6em;color:var(--mute);font-weight:500}
-.ws-hero{flex:1;display:grid;grid-template-columns:1.1fr 1fr;gap:4%;padding:5% 4% 0;align-items:start}
-.ws-hero b{display:block;font-family:'Inter Tight',sans-serif;font-size:clamp(16px,3.3vw,40px);line-height:1;letter-spacing:-.04em}
-.ws-hero p{margin:5% 0 0;font-size:clamp(7px,1vw,12px);color:var(--mute);line-height:1.4}
-.ws-btns{display:flex;gap:6px;margin-top:6%}
-.ws-btns i{font-style:normal;font-size:clamp(7px,.9vw,11px);font-weight:600;padding:.6em 1.2em;border-radius:99px;background:var(--blue);color:#fff}
-.ws-btns i+i{background:#F5F5F7;color:var(--ink)}
-.ws-img{height:100%;border-radius:10px 10px 0 0;background:#EAEEFF url(images/moving-scene.svg) 50% 100%/cover no-repeat;overflow:hidden}
+.ap{flex:1;display:grid;grid-template-columns:26% 1fr;background:#fff;color:#1B1A3A;font-family:Inter,system-ui,sans-serif;font-size:clamp(6px,.95vw,12px)}
+.ap-side{background:#F5F5FD;border-right:1px solid #E6E6F2;padding:9% 8%;display:flex;flex-direction:column;gap:1.1em}
+.ap-logo{display:flex;align-items:center;gap:.6em;font-weight:700;white-space:nowrap;font-size:clamp(6px,1.25vw,15px);margin-bottom:.8em}
+.ap-logo i{width:1.4em;height:1.4em;border-radius:.35em;background:linear-gradient(135deg,#7A5AF8,#E2547A)}
+.ap-side span{display:flex;align-items:center;gap:.8em;color:#6A6A86;padding:.55em .7em;border-radius:.6em}
+.ap-side span::before{content:"";width:.5em;height:.5em;border-radius:2px;background:#D5D5EA}
+.ap-side .on{background:#5B5BE6;color:#fff;font-weight:600}.ap-side .on::before{background:#fff}
+.ap-main{padding:5% 6%;display:flex;flex-direction:column;gap:3%;min-width:0}
+.ap-top{display:flex;justify-content:space-between;align-items:flex-start}
+.ap-top small{display:block;font-size:.75em;letter-spacing:.1em;color:#8A8AA3;font-weight:600}
+.ap-top b{display:block;font-family:'Inter Tight',sans-serif;font-size:clamp(14px,2.8vw,34px);letter-spacing:-.02em;margin-top:.15em}
+.ap-top em{font-style:normal;font-weight:700;font-size:.85em;color:#1E9E50;background:#E5F6EC;padding:.4em .8em;border-radius:99px}
+.ap-chart{flex:1;min-height:0}.ap-chart svg{width:100%;height:100%;display:block}
+.ap-rows{display:grid;gap:.6em}
+.ap-rows div{display:flex;align-items:center;gap:.8em;border:1px solid #E6E6F2;border-radius:.6em;padding:.55em .9em;font-weight:600}
+.ap-rows div::before{content:"";width:1.4em;height:1.4em;border-radius:50%;background:#E4E2FB}
+.ap-rows div span{margin-left:auto;color:#6A6A86;font-weight:500}
+.ap-rows div em{font-style:normal;font-size:.8em;font-weight:700;padding:.25em .7em;border-radius:99px;background:#E5F6EC;color:#1E9E50}
+.ap-rows div em.r{background:#FFF4DE;color:#B26B00}
 .phone{position:absolute;right:2%;bottom:0;width:20%;background:#1D1D1F;border-radius:22px;padding:1.2%;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
-.phone .ps{aspect-ratio:9/19;background:#fff;border-radius:16px;padding:12% 10%;display:flex;flex-direction:column;gap:7%;text-align:left}
-.phone b{font-family:'Inter Tight',sans-serif;font-size:clamp(9px,1.5vw,18px);line-height:1;letter-spacing:-.03em}
-.phone .pimg{flex:1;border-radius:8px;background:#EAEEFF url(images/moving-scene.svg) 62% 100%/cover no-repeat}
-.phone i{font-style:normal;text-align:center;font-size:clamp(6px,.8vw,10px);font-weight:600;padding:.8em;border-radius:99px;background:var(--blue);color:#fff}
+.phone .ps{aspect-ratio:9/19;background:#FBF8F1;border-radius:16px;padding:14% 9% 10%;display:flex;flex-direction:column;gap:5%;text-align:left;color:#3B2F2A}
+.op-logo{display:flex;align-items:center;gap:4%;color:#B4482A;font-weight:700;font-size:clamp(6px,.85vw,10px)}
+.op-hi{font-size:clamp(4px,.55vw,7px);letter-spacing:.08em;color:#4F6B60;margin-top:4%}
+.phone .ps b{font-family:'Inter Tight',sans-serif;font-size:clamp(10px,1.65vw,20px);line-height:1.02;letter-spacing:-.03em;font-weight:600}
+.op-sub{font-size:clamp(5px,.65vw,8px);color:#4F6B60;line-height:1.35}
+.op-card{flex:1;border:1px solid #A9D6C3;background:#D6EEE4;border-radius:7px;display:flex;flex-direction:column;justify-content:center;padding:0 8%;color:#17654A;font-weight:600;font-size:clamp(8px,1.2vw,15px);line-height:1.1}
+.op-card small{font-size:clamp(4px,.5vw,6px);letter-spacing:.08em;color:#4F6B60;font-weight:500;margin-bottom:6%}
+.phone i{font-style:normal;text-align:center;font-size:clamp(6px,.8vw,10px);font-weight:600;padding:.9em;border-radius:7px;background:#17654A;color:#fff}
 .caption{font-size:13px;color:var(--mute);margin:18px 0 0}
 </style>
 <section class="hero" id="top">
@@ -108,14 +122,20 @@ a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 <div class="stage" aria-hidden="true">
 <div class="lap" id="lap">
 <div class="lid"><div class="scr">
-<div class="ws-nav"><span>Maple Movers</span><span><span>Services</span><span>Pricing</span><span>Contact</span></span></div>
-<div class="ws-hero"><div><b>Moving day, sorted.</b><p>Local and long-distance moves with careful crews and fixed prices.</p><div class="ws-btns"><i>Get a quote</i><i>Call now</i></div></div><div class="ws-img"></div></div>
+<div class="ap">
+<div class="ap-side"><div class="ap-logo"><i></i>Partner Portal</div><span>Prevet</span><span>Application</span><span>Integration</span><span>Support</span><span>Reporting</span><span class="on">Residuals</span></div>
+<div class="ap-main">
+<div class="ap-top"><div><small>RESIDUALS · THIS MONTH</small><b>$48,920</b></div><em>+12.4%</em></div>
+<div class="ap-chart"><svg viewBox="0 0 400 110" preserveAspectRatio="none"><defs><linearGradient id="apg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B5BE6" stop-opacity=".28"/><stop offset="1" stop-color="#5B5BE6" stop-opacity="0"/></linearGradient></defs><path d="M0 92C40 80 60 62 100 70S150 78 180 60 240 22 290 26 340 40 360 30 390 8 400 6V110H0Z" fill="url(#apg)"/><path d="M0 92C40 80 60 62 100 70S150 78 180 60 240 22 290 26 340 40 360 30 390 8 400 6" fill="none" stroke="#5B5BE6" stroke-width="3" vector-effect="non-scaling-stroke"/></svg></div>
+<div class="ap-rows"><div>Northside Retail<span>$1,240</span><em>Live</em></div><div>Brightway Goods<span>$0</span><em class="r">Review</em></div><div>Peak Wellness<span>$860</span><em>Live</em></div></div>
+</div>
+</div>
 </div></div>
 <div class="base"></div>
 </div>
-<div class="phone" id="phone"><div class="ps"><b>Moving day, sorted.</b><div class="pimg"></div><i>Tap to call</i></div></div>
+<div class="phone" id="phone"><div class="ps"><div class="op-logo"><svg width="1.3em" height="1.3em" viewBox="0 0 24 24"><path d="M2 13h5l2.5-7 4 13 3-9 1.5 3H22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>OPD Saathi</div><div class="op-hi">NAMASTE, ANITA</div><b>Your visit, made simpler.</b><div class="op-sub">Plan your government hospital OPD visit.</div><div class="op-card"><small>YOUR VISIT</small>General Medicine</div><i>View my visit</i></div></div>
 </div>
-<div class="wrap"><p class="caption">Sample website design.</p></div>
+<div class="wrap"><p class="caption">From our work: the AllayPay partner portal and the OPD Saathi app concept.</p></div>
 </section>
 
 <style>
@@ -312,18 +332,42 @@ form input,form textarea{font:400 17px Inter,system-ui,sans-serif;padding:12px 1
 form input:focus,form textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 4px rgba(31,75,255,.15)}
 form textarea{resize:vertical;min-height:96px}
 form .pill{width:100%;min-height:50px}
+form{position:relative;overflow:hidden}
+.fld{display:grid;gap:6px}
+.fld label{display:block;font-weight:500;font-size:15px;color:#424245}
+.fld .opt{font-weight:400;color:var(--mute)}
+form [aria-invalid="true"]{border-color:#D70015;background:#FFF8F8}
+form [aria-invalid="true"]:focus{border-color:#D70015;box-shadow:0 0 0 4px rgba(215,0,21,.14)}
+.ferr{display:flex;gap:6px;align-items:flex-start;margin:0;font-size:14px;line-height:1.35;color:#B00012}
+.ferr:empty{display:none}
+.ferr::before{content:"!";flex:none;display:grid;place-items:center;width:16px;height:16px;margin-top:1px;border-radius:50%;background:#D70015;color:#fff;font:700 11px/1 Inter,system-ui,sans-serif}
 #fmsg{margin:0;font-size:15px;color:#424245;min-height:1.5em}
+#fmsg.err{padding:12px 14px;border-radius:12px;background:#FFF1F1;color:#B00012;border:1px solid #F5C2C7}
+#fmsg.err a{color:#B00012;text-decoration:underline}
+.pill:disabled{opacity:.7;cursor:progress}
+.spin{width:18px;height:18px;margin-right:10px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+#fmsg.ok{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:#EEF9F2;border:1px solid #BFE6CD;color:#14532D;animation:fi .35s ease-out}
+#fmsg.ok .tk{flex:none;width:28px;height:28px;border-radius:50%;background:#1E9E50;display:grid;place-items:center}
+#fmsg.ok .tk path{stroke-dasharray:30;stroke-dashoffset:30;animation:dr .5s .1s ease-out forwards}
+#fmsg.ok strong{display:block;font-size:16px;color:#14532D}
+#fmsg.ok span{font-size:14px;color:#256B3F}
+#fmsg.out{opacity:0;transform:translateY(-4px);transition:opacity .4s,transform .4s}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}}
+@keyframes dr{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){#fmsg.ok,#fmsg.ok .tk path,#fmsg.out,.spin{transition:none;animation:none;stroke-dashoffset:0}}
 </style>
 <section class="band alt cta" id="audit" aria-labelledby="ah">
 <div class="wrap in">
 <div><h2 id="ah">Is your website losing customers?</h2><p class="lead">Send us your link. We will reply with three clear fixes to get more calls and leads. Free, with no obligation.</p><p class="mail">Prefer email? devender@coodflix.com</p></div>
 <form id="af" novalidate>
-<label for="fn">Name<input id="fn" name="name" autocomplete="name" required></label>
-<label for="fe">Email<input id="fe" name="email" type="email" autocomplete="email" required></label>
-<label for="fw">Website<input id="fw" name="website" type="url" placeholder="https://"></label>
-<label for="fm">What do you need?<textarea id="fm" name="message"></textarea></label>
+<div class="fld"><label for="fn">Name</label><input id="fn" name="name" autocomplete="name" required aria-describedby="fn-e"><p class="ferr" id="fn-e"></p></div>
+<div class="fld"><label for="fe">Email</label><input id="fe" name="email" type="email" autocomplete="email" required aria-describedby="fe-e"><p class="ferr" id="fe-e"></p></div>
+<div class="fld"><label for="fw">Website <span class="opt">(optional)</span></label><input id="fw" name="website" type="url" inputmode="url" placeholder="https://" aria-describedby="fw-e"><p class="ferr" id="fw-e"></p></div>
+<div class="fld"><label for="fm">What do you need? <span class="opt">(optional)</span></label><textarea id="fm" name="message" maxlength="2000" aria-describedby="fm-e"></textarea><p class="ferr" id="fm-e"></p></div>
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <button class="pill" type="submit">Get my free audit</button>
-<p id="fmsg" role="status"></p>
+<div id="fmsg" role="status" aria-live="polite"></div>
 </form>
 </div>
 </section>
@@ -369,14 +413,44 @@ document.getElementById('gn').addEventListener('click',()=>step(1));
 gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
 
 const form=document.getElementById('af'),msg=document.getElementById('fmsg');
-form.addEventListener('submit',e=>{e.preventDefault();
-const n=document.getElementById('fn').value.trim(),m=document.getElementById('fe').value.trim();
-if(!n||!/^\S+@\S+\.\S+$/.test(m)){msg.textContent='Please add your name and a valid email.';return}
+const btn=form.querySelector('button[type=submit]'),btnLabel=btn.textContent;
 const KEY='1fedcdb1-7779-4bc2-b50b-ff1627dae62d';
-if(KEY.startsWith('YOUR_')){msg.textContent='Form not connected yet: add your Web3Forms access key.';return}
-const btn=form.querySelector('button');btn.disabled=true;msg.textContent='Sending...';
+const MAIL='<a href="mailto:devender@coodflix.com">devender@coodflix.com</a>';
+const F={fn:document.getElementById('fn'),fe:document.getElementById('fe'),fw:document.getElementById('fw'),fm:document.getElementById('fm')};
+const rules={
+fn:v=>!v?'Please enter your name.':v.length<2?'Name looks too short.':'',
+fe:v=>!v?'Please enter your email so we can reply.':!v.includes('@')?'An email needs an @ sign. Example: name@company.com':!/^[A-Za-z0-9._%+-]+@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,24}$/.test(v)||/\.\./.test(v)||/^\.|\.@/.test(v)?'This email doesn\'t look right. Example: name@company.com':'',
+fw:v=>{if(!v)return'';try{const u=new URL(/^https?:\/\//i.test(v)?v:'https://'+v);return /\./.test(u.hostname)?'':'Please enter a full website address, like yoursite.com'}catch(e){return'Please enter a full website address, like yoursite.com'}},
+fm:v=>v.length>2000?'Please keep your message under 2000 characters.':''};
+let tried=false,hideT;
+const check=id=>{const el=F[id],err=rules[id](el.value.trim()),box=document.getElementById(id+'-e');box.textContent=err;el.setAttribute('aria-invalid',err?'true':'false');return !err};
+Object.keys(F).forEach(id=>{const el=F[id];
+el.addEventListener('input',()=>{if(tried||el.getAttribute('aria-invalid')==='true')check(id);if(msg.classList.contains('err'))clearMsg();});
+el.addEventListener('blur',()=>{if(el.value.trim()||tried)check(id)});});
+const setBusy=b=>{btn.disabled=b;btn.innerHTML=b?'<span class="spin" aria-hidden="true"></span>Sending...':btnLabel};
+const fail=t=>{clearTimeout(hideT);msg.className='err';msg.innerHTML=t};
+const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clearMsg=()=>{clearTimeout(hideT);msg.textContent='';msg.className=''};
+const showDone=name=>{clearMsg();const first=name?esc(name.split(' ')[0]):'';
+msg.className='ok';msg.innerHTML=`<span class="tk" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Thank you${first?', '+first:''}!</strong><span>Your audit request is in. We will reply within one working day.</span></div>`;
+hideT=setTimeout(()=>{msg.classList.add('out');hideT=setTimeout(clearMsg,400)},7000)};
+form.addEventListener('submit',e=>{e.preventDefault();tried=true;clearMsg();
+const bad=Object.keys(F).filter(id=>!check(id));
+if(bad.length){F[bad[0]].focus();fail(bad.length>1?'Please fix the highlighted fields.':'Please fix the highlighted field.');return}
+if(!navigator.onLine){fail('You seem to be offline. Check your internet connection and try again.');return}
+const w=F.fw.value.trim();if(w&&!/^https?:\/\//i.test(w))F.fw.value='https://'+w;
+const name=F.fn.value.trim();setBusy(true);
 const data=new FormData(form);data.append('access_key',KEY);data.append('subject','New audit request from coodflix.com');data.append('from_name','Coodflix website');
-fetch('https://api.web3forms.com/submit',{method:'POST',body:data}).then(r=>r.json()).then(j=>{if(j.success){form.reset();msg.textContent='Thanks! We will reply within one working day.'}else{msg.textContent='Something went wrong. Please email devender@coodflix.com.'}}).catch(()=>{msg.textContent='Could not send. Please email devender@coodflix.com.'}).finally(()=>{btn.disabled=false});});
+const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),15000);
+fetch('https://api.web3forms.com/submit',{method:'POST',body:data,headers:{Accept:'application/json'},signal:ctl.signal})
+.then(r=>r.json().catch(()=>({success:false,status:r.status})).then(j=>({ok:r.ok,status:r.status,j})))
+.then(({ok,status,j})=>{
+if(ok&&j.success){form.reset();tried=false;Object.keys(F).forEach(id=>{F[id].removeAttribute('aria-invalid');document.getElementById(id+'-e').textContent=''});showDone(name);return}
+if(status===429)fail('Too many attempts. Please wait a minute and try again, or email '+MAIL+'.');
+else if(status>=500)fail('Our form service is having trouble right now. Please try again shortly, or email '+MAIL+'.');
+else fail('We couldn\'t send your request. Please try again, or email '+MAIL+'.');})
+.catch(err=>{fail(err.name==='AbortError'?'This is taking too long. Please check your connection and try again, or email '+MAIL+'.':'Could not connect. Please check your internet and try again, or email '+MAIL+'.')})
+.finally(()=>{clearTimeout(to);setBusy(false)});});
 
 const say=document.getElementById('say');
 say.innerHTML=say.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
