@@ -20,6 +20,7 @@ export const site = {
     linkedin: 'https://www.linkedin.com/in/devender-singh-ux/',
     dribbble: 'https://dribbble.com/devendersingh385',
     instagram: 'https://www.instagram.com/uxbydevender/',
+    upwork: 'https://www.upwork.com/freelancers/~019d0f23a4b9a57955',
   },
 } as const
 

@@ -153,7 +153,7 @@ export default function Home() {
             </p>
             <div className="acts-d">
               <a className="pill" href="#audit">Talk about your project</a>
-              <a className="more" href={site.socials.linkedin} target="_blank" rel="noopener">LinkedIn profile</a>
+              <a className="more" href={site.socials.upwork} target="_blank" rel="noopener">Read client reviews on Upwork</a>
             </div>
           </div>
           <ul className="checks">

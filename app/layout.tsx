@@ -53,7 +53,7 @@ const orgJsonLd = {
     '@type': 'Person',
     name: site.founder,
     jobTitle: 'Senior UX/UI Designer',
-    sameAs: [site.socials.linkedin, site.socials.dribbble, site.socials.instagram, site.portfolio],
+    sameAs: [site.socials.linkedin, site.socials.upwork, site.socials.dribbble, site.socials.instagram, site.portfolio],
   },
   sameAs: [site.socials.linkedin, site.socials.dribbble, site.socials.instagram],
 }

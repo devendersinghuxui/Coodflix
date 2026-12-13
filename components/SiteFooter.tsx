@@ -42,6 +42,7 @@ export default function SiteFooter() {
           <div>
             <h4>Follow</h4>
             <ul>
+              <li><a href={site.socials.upwork} rel="noopener" target="_blank">Upwork reviews</a></li>
               <li><a href={site.socials.linkedin} rel="noopener" target="_blank">LinkedIn</a></li>
               <li><a href={site.socials.dribbble} rel="noopener" target="_blank">Dribbble</a></li>
               <li><a href={site.socials.instagram} rel="noopener" target="_blank">Instagram</a></li>
