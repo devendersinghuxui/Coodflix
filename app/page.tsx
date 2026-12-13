@@ -160,7 +160,7 @@ export default function Home() {
       <section className="band" id="work" aria-labelledby="wh">
         <div className="wrap head">
           <h2 id="wh">Recent work.</h2>
-          <p>A fintech dashboard, an events website and a healthcare app concept.</p>
+          <p>A fintech portal and website, an events website and a healthcare app concept.</p>
         </div>
         <WorkGallery />
       </section>

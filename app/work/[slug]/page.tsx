@@ -78,6 +78,12 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
               {sec.bullets && <ul>{sec.bullets.map((b) => <li key={b}>{b}</li>)}</ul>}
             </div>
           ))}
+          {w.extra?.map((x) => (
+            <figure className="cs-fig" key={x.src}>
+              <Image src={x.src} alt={x.alt} width={x.width} height={x.height} sizes="(max-width: 800px) 92vw, 760px" style={{ width: '100%', height: 'auto' }} />
+              <figcaption>{x.caption}</figcaption>
+            </figure>
+          ))}
           <p className="cs-credit">{w.credit}</p>
           <p>
             {w.links.map((l, i) => (

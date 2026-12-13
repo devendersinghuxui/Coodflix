@@ -8,6 +8,7 @@ export type CaseStudy = {
   summary: string
   tags: string[]
   image: { src: string; alt: string; width: number; height: number }
+  extra?: { src: string; alt: string; caption: string; width: number; height: number }[]
   sections: { title: string; paragraphs?: string[]; bullets?: string[] }[]
   credit: string
   links: { label: string; href: string }[]
@@ -29,11 +30,15 @@ export const work: CaseStudy[] = [
       'AllayPay helps businesses accept payments. We designed its B2B partner portal and its B2C marketing website, working with the client and their product and development team.',
     tags: ['Fintech', 'B2B dashboard', 'Marketing website', 'Desktop and mobile'],
     image: {
-      src: '/images/hero-allaypay-portal.webp',
-      alt: 'AllayPay partner portal showing application status counts and an application list',
+      src: '/images/work-allaypay-portal.webp',
+      alt: 'AllayPay Partner Portal dashboard with monthly reports, top merchants and open tickets',
       width: 1600,
-      height: 926,
+      height: 1200,
     },
+    extra: [
+      { src: '/images/hero-allaypay-portal.webp', alt: 'AllayPay Partner Portal applications screen with status counts and an application list', caption: 'Applications: status cards filter the list below.', width: 1600, height: 926 },
+      { src: '/images/work-allaypay-website.webp', alt: 'AllayPay marketing website homepage on a desktop monitor', caption: 'The AllayPay marketing website for merchants.', width: 1600, height: 1200 },
+    ],
     sections: [
       {
         title: 'The brief',
@@ -85,11 +90,14 @@ export const work: CaseStudy[] = [
       'Foodieland hosts food-stall events. Its old WordPress site made every new event and design change slow and fiddly. The team rebuilt the client’s design in Next.js so events can be updated without redoing layouts.',
     tags: ['Events', 'Next.js', 'Front-end development', 'Website remake'],
     image: {
-      src: '/images/work-foodieland.webp',
-      alt: 'Foodieland events website next to the event data file that drives it',
-      width: 1256,
-      height: 742,
+      src: '/images/work-foodieland-site.webp',
+      alt: 'Foodieland events website homepage announcing the 2027 Phoenix event',
+      width: 1600,
+      height: 1200,
     },
+    extra: [
+      { src: '/images/work-foodieland.webp', alt: 'Foodieland website next to the event data file that drives it', caption: 'Events come from one data file, so new events do not mean new layouts.', width: 1256, height: 742 },
+    ],
     sections: [
       {
         title: 'The problem',

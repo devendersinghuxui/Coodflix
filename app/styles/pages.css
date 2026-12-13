@@ -139,3 +139,7 @@ a.box:hover h3{color:var(--blue)}
 
 .prose a.pill{text-decoration:none;color:#fff}
 .prose .callout h2{margin-top:0}
+.cs-fig{margin:48px 0 0}
+.cs-fig img{display:block;border-radius:20px;background:var(--alt)}
+.cs-fig figcaption{font-size:15px;color:var(--mute);margin-top:12px;text-align:center}
+.card .shot img{object-position:50% 50%}
