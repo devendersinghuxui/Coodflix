@@ -36,7 +36,7 @@ export default function SiteFooter() {
             <ul>
               <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
               <li><Link href="/#audit">Free website audit</Link></li>
-              <li>Working with clients in Canada, the UK, Australia and India</li>
+              <li>Taking projects from Canada, the UK, Australia and India</li>
             </ul>
           </div>
           <div>

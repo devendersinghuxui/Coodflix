@@ -24,6 +24,10 @@ export default function SiteHeader() {
     return () => removeEventListener('keydown', onKey)
   }, [open])
 
+  // Pages that include the audit form: link to it in place instead of leaving the page
+  const hasForm = path === '/' || path === '/services' || path.startsWith('/services/') || path.startsWith('/work/')
+  const auditHref = hasForm ? '#audit' : '/#audit'
+
   const current = (href: string) =>
     !href.includes('#') && (path === href || path.startsWith(href + '/')) ? 'page' : undefined
 
@@ -42,7 +46,7 @@ export default function SiteHeader() {
           ))}
         </nav>
         <div className="navr">
-          <Link className="pill" href="/#audit">Free audit</Link>
+          <Link className="pill" href={auditHref}>Free audit</Link>
           <button
             type="button"
             className="menubtn"

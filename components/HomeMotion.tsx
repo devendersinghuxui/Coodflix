@@ -15,12 +15,6 @@ export default function HomeMotion() {
       return
     }
     gsap.registerPlugin(ScrollTrigger)
-    const box = document.getElementById('cutbox')
-    const rng = document.getElementById('cutr') as HTMLInputElement | null
-    const setCut = (v: number) => {
-      if (rng) rng.value = String(v)
-      box?.style.setProperty('--cut', `${100 - v}%`)
-    }
 
     const ctx = gsap.context(() => {
       gsap.from('.hero .name, .hero h1, .hero .sub, .hero .acts', { y: 30, opacity: 0, duration: 1.1, stagger: 0.12, ease: 'power3.out' })
@@ -28,7 +22,7 @@ export default function HomeMotion() {
       gsap.fromTo('#lap', { scale: 0.86 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '.stage', start: 'top 85%', end: 'bottom 70%', scrub: true } })
       gsap.fromTo('#phone', { yPercent: 30 }, { yPercent: -6, ease: 'none', scrollTrigger: { trigger: '.stage', start: 'top 85%', end: 'bottom 60%', scrub: true } })
 
-      gsap.utils.toArray<HTMLElement>('.home .head').forEach((h) =>
+      gsap.utils.toArray<HTMLElement>('.home .head, #about .split > div:first-child').forEach((h) =>
         gsap.from(h.children, { y: 40, opacity: 0, duration: 1, stagger: 0.1, ease: 'power3.out', scrollTrigger: { trigger: h, start: 'top 85%' } }),
       )
       gsap.utils.toArray<HTMLElement>('.tile').forEach((t) =>
@@ -37,14 +31,11 @@ export default function HomeMotion() {
       gsap.from('.card', { x: 80, opacity: 0, duration: 1.1, stagger: 0.12, ease: 'power3.out', scrollTrigger: { trigger: '#gal', start: 'top 85%' } })
       gsap.from('.plan', { y: 60, opacity: 0, duration: 1, stagger: 0.1, ease: 'power3.out', scrollTrigger: { trigger: '.plans', start: 'top 85%' } })
 
-      const o = { v: 0 }
       const mm = gsap.matchMedia()
       mm.add('(min-width: 900px)', () => {
-        gsap.fromTo(o, { v: 0 }, { v: 100, ease: 'none', onUpdate: () => setCut(o.v), scrollTrigger: { trigger: '#cutwrap', start: 'center center', end: '+=900', pin: true, scrub: 0.6 } })
         gsap.to('#sfill', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '#steps', start: 'top 75%', end: 'bottom 55%', scrub: true } })
       })
       mm.add('(max-width: 899px)', () => {
-        gsap.fromTo(o, { v: 0 }, { v: 100, ease: 'none', onUpdate: () => setCut(o.v), scrollTrigger: { trigger: '#cutbox', start: 'top 80%', end: 'bottom 35%', scrub: 0.6 } })
         gsap.to('#sfill', { scaleY: 1, ease: 'none', scrollTrigger: { trigger: '#steps', start: 'top 75%', end: 'bottom 60%', scrub: true } })
       })
 

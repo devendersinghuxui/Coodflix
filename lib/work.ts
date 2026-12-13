@@ -15,7 +15,7 @@ export type CaseStudy = {
   service: string
 }
 
-const P = 'https://devender-portfolio-ux.vercel.app'
+const P = 'https://devendersingh.com'
 
 export const work: CaseStudy[] = [
   {

@@ -15,7 +15,7 @@ export const site = {
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '',
   // Google Analytics 4 measurement ID, e.g. G-ABC123XYZ
   gaId: process.env.NEXT_PUBLIC_GA_ID ?? '',
-  portfolio: 'https://devender-portfolio-ux.vercel.app',
+  portfolio: 'https://devendersingh.com',
   socials: {
     linkedin: 'https://www.linkedin.com/in/devender-singh-ux/',
     dribbble: 'https://dribbble.com/devendersingh385',

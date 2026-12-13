@@ -143,3 +143,12 @@ a.box:hover h3{color:var(--blue)}
 .cs-fig img{display:block;border-radius:20px;background:var(--alt)}
 .cs-fig figcaption{font-size:15px;color:var(--mute);margin-top:12px;text-align:center}
 .card .shot img{object-position:50% 50%}
+
+/* About band on home */
+#about .split{align-items:center}
+#about h2{color:#F5F5F7}
+#about .lead{color:#A1A1A6;max-width:520px}
+.eyebrow-d{margin:0 0 14px;font-family:var(--f-head),sans-serif;font-weight:600;font-size:17px;color:#9DB4FF}
+.acts-d{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:30px;font-size:18px}
+#about .more{color:#9DB4FF}
+.dark .checks b{color:#F5F5F7}

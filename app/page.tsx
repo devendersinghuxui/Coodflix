@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import AuditSection from '@/components/AuditSection'
-import BeforeAfter from '@/components/BeforeAfter'
 import HomeMotion from '@/components/HomeMotion'
 import JsonLd from '@/components/JsonLd'
 import WorkGallery from '@/components/WorkGallery'
@@ -143,17 +142,26 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="band dark" id="difference" aria-labelledby="dh">
-        <div className="wrap">
-          <div className="head">
-            <h2 id="dh">Same business.<br />A whole new first impression.</h2>
-            <p>Scroll or drag to watch a dated website become one that sells.</p>
+      <section className="band dark" id="about" aria-labelledby="abh">
+        <div className="wrap split">
+          <div>
+            <p className="eyebrow-d">Who you work with</p>
+            <h2 id="abh">A senior designer who also writes the code.</h2>
+            <p className="lead">
+              Coodflix is run by {site.founder}, a Senior UX/UI Designer who has designed websites, dashboards and apps since 2019,
+              led design on client projects and mentored junior designers. You talk to the person doing the work, from the first call to launch.
+            </p>
+            <div className="acts-d">
+              <a className="pill" href="#audit">Talk about your project</a>
+              <a className="more" href={site.socials.linkedin} target="_blank" rel="noopener">LinkedIn profile</a>
+            </div>
           </div>
-          <BeforeAfter />
-          <div className="vs cutwrap">
-            <div><h3>Before</h3><ul><li>Tiny text, hard to read on a phone</li><li>No clear way to call or get a quote</li><li>Slow, and painful to update</li></ul></div>
-            <div><h3 style={{ color: '#F5F5F7' }}>After Coodflix</h3><ul><li>The offer is clear the moment it opens</li><li>One-tap call and quote buttons</li><li>Fast on any phone, easy to update</li></ul></div>
-          </div>
+          <ul className="checks">
+            <li><div><b>Seven years of product and web design</b><span>Fintech dashboards, marketing websites, events sites and app concepts.</span></div></li>
+            <li><div><b>Design and development in one place</b><span>What you approve in Figma is what gets built, with no hand-off gaps.</span></div></li>
+            <li><div><b>Clear prices and written quotes</b><span>Starting prices on the site, and every quote confirmed before work begins.</span></div></li>
+            <li><div><b>Direct communication</b><span>Updates by email or WhatsApp, and a reply within one working day.</span></div></li>
+          </ul>
         </div>
       </section>
 
